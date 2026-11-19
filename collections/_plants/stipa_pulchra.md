@@ -1,4 +1,4 @@
----
+r--
 plant_id: 88
 
 category: "grass"
@@ -24,7 +24,6 @@ icon:
 
 inventory: 
     -   cnps_master_inventory
-    -   current
     -   cnps_2026_fall
     -   cnps_2026_summer
     -   cnps_2026_spring
