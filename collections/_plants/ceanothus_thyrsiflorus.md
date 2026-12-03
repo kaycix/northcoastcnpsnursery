@@ -27,6 +27,7 @@ icon:
         url: https://calscape.org/photos/912?srchcr=sc642c7050ef4ac 
 
 inventory: 
+    -   current
     -   cnps_master_inventory
     -   cnps_2026_fall
     -   cnps_2026_summer
